@@ -14,7 +14,7 @@
   };
   const app = initializeApp(firebaseConfig);
   const auth = getAuth();
-  const Signup=()=>{
+  const signUp=()=>{
 signInWithCustomToken(auth, token)
   .then((userCredential) => {
     // Signed in
