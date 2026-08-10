@@ -1,35 +1,37 @@
-
-
 import { initializeApp } from "https://www.gstatic.com/firebasejs/12.17.1/firebase-app.js";
-import { getAuth, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/12.17.1/firebase-auth.js"
+import {
+  getAuth,
+  signInWithEmailAndPassword
+} from "https://www.gstatic.com/firebasejs/12.17.1/firebase-auth.js";
 
 const firebaseConfig = {
-    apiKey: "AIzaSyAWZl48_s-hi28p3f3Im7gw4NRaG6aeT4w",
-    authDomain: "ctc-msre.firebaseapp.com",
-    projectId: "ctc-msre",
-    storageBucket: "ctc-msre.firebasestorage.app",
-    messagingSenderId: "651979705875",
-    appId: "1:651979705875:web:220dd8f8d5b520346779e6",
-    measurementId: "G-NFEZKLV4YG"
+  apiKey: "AIzaSyAWZl48_s-hi28p3f3Im7gw4NRaG6aeT4w",
+  authDomain: "ctc-msre.firebaseapp.com",
+  projectId: "ctc-msre",
+  storageBucket: "ctc-msre.firebasestorage.app",
+  messagingSenderId: "651979705875",
+  appId: "1:651979705875:web:220dd8f8d5b520346779e6",
+  measurementId: "G-NFEZKLV4YG"
 };
+
 const app = initializeApp(firebaseConfig);
-const auth = getAuth();
-const signup = document.querySelector(".btn")
+const auth = getAuth(app);
+
+const signup = document.querySelector(".btn");
+
 signup.addEventListener("click", () => {
+  const email = document.getElementById("email").value;
+  const pass = document.getElementById("pass").value;
 
-    const email = document.getElementById("email").value;
-    const pass = document.getElementById("pass").value;
+  signInWithEmailAndPassword(auth, email, pass)
+    .then((userCredential) => {
+      console.log("You are logged in!");
 
-    signInWithCustomToken(email, pass)
-        .then((userCredential) => {
-            console.log("You are loged in !")
-            const user = userCredential.user;
-
-        })
-        .catch((error) => {
-            const errorCode = error.code;
-            const errorMessage = error.message;
-            console.log(errorMessage)
-        });
-})
-
+      const user = userCredential.user;
+      console.log(user);
+    })
+    .catch((error) => {
+      console.log(error.code);
+      console.log(error.message);
+    });
+});
