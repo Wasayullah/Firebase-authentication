@@ -27,6 +27,7 @@ signup.addEventListener("click", (event) => {
     const pass = document.getElementById("pass").value;
 
     createUserWithEmailAndPassword(auth, email, pass)
+
         .then((userCredential) => {
 
             const user = userCredential.user;
@@ -34,11 +35,16 @@ signup.addEventListener("click", (event) => {
             console.log("Account created!");
             console.log(user);
 
+            // Redirect after signup
+            window.location.href = "login.html";
+
         })
+
         .catch((error) => {
 
             console.log("Error:", error.code);
             console.log("Message:", error.message);
 
         });
+
 });
