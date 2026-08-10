@@ -1,7 +1,8 @@
-
-
 import { initializeApp } from "https://www.gstatic.com/firebasejs/12.17.1/firebase-app.js";
-import { getAuth, createUserWithEmailAndPassword()} from"https://www.gstatic.com/firebasejs/12.17.1/firebase-auth.js"
+import {
+    getAuth,
+    createUserWithEmailAndPassword
+} from "https://www.gstatic.com/firebasejs/12.17.1/firebase-auth.js";
 
 const firebaseConfig = {
     apiKey: "AIzaSyAWZl48_s-hi28p3f3Im7gw4NRaG6aeT4w",
@@ -12,24 +13,32 @@ const firebaseConfig = {
     appId: "1:651979705875:web:220dd8f8d5b520346779e6",
     measurementId: "G-NFEZKLV4YG"
 };
+
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
-const signup = document.querySelector(".btn")
-signup.addEventListener("click", () => {
 
-    const email = document.getElementById("email");
-    const pass = document.getElementById("pass");
+const signup = document.querySelector(".btn");
 
-    createUserWithEmailAndPassword()(auth, email.value, pass.value)
+signup.addEventListener("click", (event) => {
+
+    event.preventDefault();
+
+    const email = document.getElementById("email").value.trim();
+    const pass = document.getElementById("pass").value;
+
+    createUserWithEmailAndPassword(auth, email, pass)
         .then((userCredential) => {
-            console.log("You are loged in !")
+
             const user = userCredential.user;
+
+            console.log("Account created!");
+            console.log(user);
 
         })
         .catch((error) => {
-            const errorCode = error.code;
-            const errorMessage = error.message;
-            console.log(errorMessage)
-        });
-})
 
+            console.log("Error:", error.code);
+            console.log("Message:", error.message);
+
+        });
+});
