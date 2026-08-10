@@ -1,0 +1,55 @@
+import { initializeApp } from "https://www.gstatic.com/firebasejs/12.17.1/firebase-app.js";
+
+import {
+    getAuth,
+    signInWithEmailAndPassword
+} from "https://www.gstatic.com/firebasejs/12.17.1/firebase-auth.js";
+
+
+const firebaseConfig = {
+    apiKey: "AIzaSyAWZl48_s-hi28p3f3Im7gw4NRaG6aeT4w",
+    authDomain: "ctc-msre.firebaseapp.com",
+    projectId: "ctc-msre",
+    storageBucket: "ctc-msre.firebasestorage.app",
+    messagingSenderId: "651979705875",
+    appId: "1:651979705875:web:220dd8f8d5b520346779e6",
+    measurementId: "G-NFEZKLV4YG"
+};
+
+
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+
+const loginForm = document.getElementById("loginForm");
+
+
+loginForm.addEventListener("submit", (event) => {
+
+    event.preventDefault();
+
+    const email = document.getElementById("email").value.trim();
+    const pass = document.getElementById("pass").value;
+
+
+    signInWithEmailAndPassword(auth, email, pass)
+
+        .then((userCredential) => {
+
+            const user = userCredential.user;
+
+            console.log("Login successful!");
+            console.log("User:", user);
+
+            // Redirect after login
+            window.location.href = "index.html";
+
+        })
+
+        .catch((error) => {
+
+            console.log("Error code:", error.code);
+            console.log("Error message:", error.message);
+
+        });
+
+});
