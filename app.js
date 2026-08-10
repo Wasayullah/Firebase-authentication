@@ -1,7 +1,7 @@
 
 
 import { initializeApp } from "https://www.gstatic.com/firebasejs/12.17.1/firebase-app.js";
-import { getAuth, signInWithEmailAndPassword } from"https://www.gstatic.com/firebasejs/12.17.1/firebase-auth.js"
+import { getAuth, createUserWithEmailAndPassword()} from"https://www.gstatic.com/firebasejs/12.17.1/firebase-auth.js"
 
 const firebaseConfig = {
     apiKey: "AIzaSyAWZl48_s-hi28p3f3Im7gw4NRaG6aeT4w",
@@ -20,7 +20,7 @@ signup.addEventListener("click", () => {
     const email = document.getElementById("email");
     const pass = document.getElementById("pass");
 
-    signInWithEmailAndPassword(auth, email.value, pass.value)
+    createUserWithEmailAndPassword()(auth, email.value, pass.value)
         .then((userCredential) => {
             console.log("You are loged in !")
             const user = userCredential.user;
