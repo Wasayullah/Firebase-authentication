@@ -14,6 +14,7 @@
   };
   const app = initializeApp(firebaseConfig);
   const auth = getAuth();
+  const Signup=()=>{
 signInWithCustomToken(auth, token)
   .then((userCredential) => {
     // Signed in
@@ -25,3 +26,4 @@ signInWithCustomToken(auth, token)
     const errorMessage = error.message;
     // ...
   });
+}
