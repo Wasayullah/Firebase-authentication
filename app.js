@@ -34,9 +34,12 @@ signup.addEventListener("click", (event) => {
             Swal.fire({
                 title: "Signup Successful!",
                 icon: "success",
-            
+                showConfirmButton: false,
+                timer: 1500
+            }).then(() => {
+
+                window.location.href = 'login.html';
             });
-            console.log(user);
 
         })
         .catch((error) => {
