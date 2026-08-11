@@ -31,7 +31,11 @@ signup.addEventListener("click", (event) => {
 
             const user = userCredential.user;
 
-            console.log("Account created!");
+            Swal.fire({
+                title: "Signup Successful!",
+                icon: "success",
+            
+            });
             console.log(user);
 
         })
