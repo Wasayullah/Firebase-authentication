@@ -17,7 +17,7 @@ const firebaseConfig = {
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 
-const signup = document.querySelector(".auth-btn");
+const signup = document.querySelector(".login");
 
 signup.addEventListener("click", (event) => {
 
