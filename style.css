@@ -138,6 +138,8 @@ body {
     background: #212529;
     color: #adb5bd;
     font-size: 0.85rem;
+    position: fixed;
+    bottom: 0;
 }
 
 .auth-footer p {
