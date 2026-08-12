@@ -14,12 +14,15 @@
 
 <body>
 
-    <div class=" page  fs-4 bg-primary  text-light d-flex justify-content-center align-items-center flex-column gap-2 text-center" style="height: 100vh; ">
-        <h1 style="margin-top: 90px;" class="d-flex align-items-center justify-content-center gap-2"><img src="./firebase.svg" width="30px" alt="">Firebase project </h1>
-        <div class=" card p-3 m-2 bg-dark text-light  d-flex flex-column gap-3">
+    <div class="auth-page">
+        <h1 class="project-title"><img src="./firebase.svg">Firebase project </h1>
+        <div class="auth-card">
 
             <div>
-                <img src="./firebase.svg" width="80px" alt="⚡">
+                <img 
+                 src="./firebase.svg"
+                 class="firebase-logo"
+                  alt="⚡">
             </div>
             <h1>Create Account</h1>
 
@@ -30,42 +33,41 @@
             <form>
 
 
-                    <input type="email" id="email" placeholder="Enter your email" required class="form-control fs-4">
+                    <input 
+                    type="email" 
+                    id="email" 
+                    placeholder="Enter your email" 
+                    required 
+                    class="form-control">
          
                 <br>
 
-   <input type="password" id="pass" placeholder="Create a password" required class="form-control fs-4">
+   <input 
+   type="password" 
+   id="pass" 
+   placeholder="Create a password" 
+   required 
+   class="form-control">
 <br>
 
-                <button type="submit" class=" btn form-control bg-primary  fs-4  text-light">
+                <button type="submit" class="auth-btn">
                     Create Account
                 </button>
 
             </form>
 <br>
-            <p class="login-text fs-4">
+            <p class="login-text">
                 Already have an account?
                 <a href="login.html" class="text-primary fs-5">Login</a>
             </p>
 
         </div>
-    <footer style="
-
-    width: 100%;
-    text-align: center;
-    margin-top: 90px;
-    padding: 10px 0;
-    color: white;
-    background-color:#212529;
-    font-size: large;
-
-
-    ">
+    </div>
+    <footer  class="auth-footer">
         <p>
             <i class="fas fa-code"></i> Developer Mohammad wasayullah <br> &copy; All rights reserved 2026
         </p>
     </footer>
-    </div>
 
     <script type="module" src="app.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
