@@ -12,129 +12,126 @@
 <style>
     @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Poppins', sans-serif;
-}
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Poppins', sans-serif;
+    }
 
-body {
-    min-height: 100vh;
+    body {
+        min-height: 100vh;
 
-    display: flex;
-    align-items: center;
-    justify-content: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
 
-    padding: 20px;
+        padding: 20px;
 
-    background:
-        radial-gradient(circle at top left, #312e81, transparent 35%),
-        radial-gradient(circle at bottom right, #0f766e, transparent 35%),
-        #080b16;
+        background:
+            radial-gradient(circle at top left, #312e81, transparent 35%),
+            radial-gradient(circle at bottom right, #0f766e, transparent 35%),
+            #080b16;
 
-    color: white;
-}
-
-.success-card {
-    width: 100%;
-    max-width: 430px;
-
-    padding: 45px 35px;
-
-    text-align: center;
-
-    background: rgba(255, 255, 255, 0.07);
-
-    border: 1px solid rgba(255, 255, 255, 0.12);
-
-    border-radius: 24px;
-
-    backdrop-filter: blur(20px);
-
-    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
-}
-
-.check {
-    width: 80px;
-    height: 80px;
-
-    margin: 0 auto 25px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    border-radius: 50%;
-
-    background: linear-gradient(
-        135deg,
-        #22c55e,
-        #14b8a6
-    );
-
-    font-size: 42px;
-    font-weight: 700;
-
-    box-shadow: 0 10px 35px rgba(34, 197, 94, 0.3);
-}
-
-h1 {
-    font-size: 28px;
-    margin-bottom: 10px;
-}
-
-p {
-    color: #a5adc4;
-    font-size: 14px;
-    line-height: 1.7;
-    margin-bottom: 30px;
-}
-
-button {
-    width: 100%;
-
-    padding: 14px;
-
-    border: none;
-    border-radius: 12px;
-
-    background: linear-gradient(
-        135deg,
-        #6366f1,
-        #14b8a6
-    );
-
-    color: white;
-
-    font-size: 15px;
-    font-weight: 600;
-
-    cursor: pointer;
-
-    transition: 0.25s;
-}
-
-button:hover {
-    transform: translateY(-2px);
-
-    box-shadow:
-        0 12px 30px rgba(99, 102, 241, 0.3);
-}
-
-@media (max-width: 480px) {
+        color: white;
+    }
 
     .success-card {
-        padding: 35px 22px;
+        width: 100%;
+        max-width: 430px;
+
+        padding: 45px 35px;
+
+        text-align: center;
+
+        background: rgba(255, 255, 255, 0.07);
+
+        border: 1px solid rgba(255, 255, 255, 0.12);
+
+        border-radius: 24px;
+
+        backdrop-filter: blur(20px);
+
+        box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
+    }
+
+    .check {
+        width: 80px;
+        height: 80px;
+
+        margin: 0 auto 25px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        border-radius: 50%;
+
+        background: linear-gradient(135deg,
+                #22c55e,
+                #14b8a6);
+
+        font-size: 42px;
+        font-weight: 700;
+
+        box-shadow: 0 10px 35px rgba(34, 197, 94, 0.3);
     }
 
     h1 {
-        font-size: 24px;
+        font-size: 28px;
+        margin-bottom: 10px;
     }
-}
+
+    p {
+        color: #a5adc4;
+        font-size: 14px;
+        line-height: 1.7;
+        margin-bottom: 30px;
+    }
+
+    button {
+        width: 100%;
+
+        padding: 14px;
+
+        border: none;
+        border-radius: 12px;
+
+        background: linear-gradient(135deg,
+                #6366f1,
+                #14b8a6);
+
+        color: white;
+
+        font-size: 15px;
+        font-weight: 600;
+
+        cursor: pointer;
+
+        transition: 0.25s;
+    }
+
+    button:hover {
+        transform: translateY(-2px);
+
+        box-shadow:
+            0 12px 30px rgba(99, 102, 241, 0.3);
+    }
+
+    @media (max-width: 480px) {
+
+        .success-card {
+            padding: 35px 22px;
+        }
+
+        h1 {
+            font-size: 24px;
+        }
+    }
 </style>
+
 <body>
-    
+
     <div class="success-card">
 
         <div class="check">
@@ -156,11 +153,11 @@ button:hover {
     <script>
         const continueBtn = document.getElementById("continueBtn");
 
-continueBtn.addEventListener("click", () => {
+        continueBtn.addEventListener("click", () => {
 
-    window.location.href = "index.html";
+            window.location.href = "index.html";
 
-});
+        });
     </script>
 
 </body>

@@ -1,0 +1,236 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0d6efd, #084298);
+    color: white;
+}
+
+
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 25px 15px 0;
+}
+
+
+.project-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: clamp(1.5rem, 4vw, 2.2rem);
+    font-weight: 600;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.project-title img {
+    width: 35px;
+    height: 35px;
+}
+
+
+.auth-card {
+    width: min(100%, 450px);
+    background: #212529;
+    border-radius: 18px;
+    padding: 35px 30px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+
+.firebase-logo {
+    width: 75px;
+    height: 75px;
+    margin-bottom: 10px;
+}
+
+
+.auth-card h1 {
+    font-size: clamp(1.7rem, 5vw, 2.2rem);
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+
+.subtitle {
+    color: #adb5bd;
+    font-size: 1rem;
+    margin-bottom: 25px;
+}
+
+
+.auth-card .form-control {
+    min-height: 55px;
+    border-radius: 10px;
+    border: 1px solid #495057;
+    background: #343a40;
+    color: white;
+    font-size: 1rem;
+    padding: 12px 15px;
+}
+
+.auth-card .form-control::placeholder {
+    color: #adb5bd;
+}
+
+.auth-card .form-control:focus {
+    background: #343a40;
+    color: white;
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.2);
+}
+
+
+.auth-btn {
+    width: 100%;
+    min-height: 55px;
+    border: none;
+    border-radius: 10px;
+    background: #0d6efd;
+    color: white;
+    font-size: 1.05rem;
+    font-weight: 600;
+    transition: 0.25s ease;
+}
+
+.auth-btn:hover {
+    background: #0b5ed7;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(13, 110, 253, 0.3);
+}
+
+
+.login-text {
+    margin: 20px 0 0;
+    color: #adb5bd;
+    font-size: 0.95rem;
+}
+
+.login-text a {
+    color: #0d6efd !important;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.login-text a:hover {
+    text-decoration: underline;
+}
+
+
+.auth-footer {
+    width: 100%;
+    text-align: center;
+    margin-top: 25px;
+    padding: 15px;
+    background: #212529;
+    color: #adb5bd;
+    font-size: 0.85rem;
+}
+
+.auth-footer p {
+    margin: 0;
+}
+
+
+@media (max-width: 768px) {
+
+    .auth-page {
+        padding-top: 20px;
+    }
+
+    .project-title {
+        margin-bottom: 15px;
+    }
+
+    .auth-card {
+        padding: 30px 25px;
+    }
+}
+
+
+
+
+@media (max-width: 480px) {
+
+    .auth-page {
+        padding: 15px 12px 0;
+        justify-content: flex-start;
+    }
+
+    .project-title {
+        margin-top: 15px;
+        font-size: 1.45rem;
+        margin-bottom: 15px;
+    }
+
+    .project-title img {
+        width: 28px;
+        height: 28px;
+    }
+
+    .auth-card {
+        width: 100%;
+        padding: 25px 18px;
+        border-radius: 15px;
+    }
+
+    .firebase-logo {
+        width: 65px;
+        height: 65px;
+    }
+
+    .auth-card h1 {
+        font-size: 1.6rem;
+    }
+
+    .subtitle {
+        font-size: 0.9rem;
+        margin-bottom: 20px;
+    }
+
+    .auth-card .form-control,
+    .auth-btn {
+        min-height: 50px;
+        font-size: 0.95rem;
+    }
+
+    .login-text {
+        font-size: 0.85rem;
+    }
+
+    .auth-footer {
+        margin-top: 20px;
+        font-size: 0.75rem;
+        padding: 12px 8px;
+    }
+}
+
+
+
+@media (max-width: 350px) {
+
+    .project-title {
+        font-size: 1.25rem;
+    }
+
+    .auth-card {
+        padding: 20px 14px;
+    }
+
+    .auth-card h1 {
+        font-size: 1.4rem;
+    }
+}
