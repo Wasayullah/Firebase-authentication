@@ -115,7 +115,7 @@ The interface uses a modern dark design with:
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/Wasayullah/Firebase-authentication
 ```
 
 ### 2. Open the project
@@ -172,7 +172,7 @@ Possible future features:
 
 ## 👨‍💻 Author
 
-**Mohammad Wasayullah**
+[**Mohammad Wasayullah**](https://github.com/Wasayullah)
 
 A practical Firebase Authentication project developed while learning modern web development.
 
