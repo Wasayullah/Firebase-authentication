@@ -46,7 +46,7 @@ signup.addEventListener("click", (event) => {
             Swal.fire({
                 icon: "error",
                 title: `${error.code}`,
-                // text: `${error.message}`,
+               
 
             });
         });

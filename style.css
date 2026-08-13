@@ -145,8 +145,23 @@ body {
 .auth-footer p {
     margin: 0;
 }
+.swal2-popup{
+background-color: #212529 !important;
+color: white !important;
+}
+div:where(.swal2-icon).swal2-error [class^=swal2-x-mark-line]{
 
-
+    background-color:#dd2c00 !important;
+}
+div:where(.swal2-icon).swal2-error {
+    border-color: #ffc400 !important;
+}
+.swal2-confirm{
+    background-color: #0d6efd;
+}
+.swal2-confirm:hover{
+    background-color: #084298;
+}
 @media (max-width: 768px) {
 
     .auth-page {

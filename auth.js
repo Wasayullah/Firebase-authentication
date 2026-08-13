@@ -43,9 +43,11 @@ signup.addEventListener("click", (event) => {
 
         })
         .catch((error) => {
+            Swal.fire({
+                icon: "error",
+                title: `${error.code}`,
+               
 
-            console.log("Error:", error.code);
-            console.log("Message:", error.message);
-
+            });
         });
 });
