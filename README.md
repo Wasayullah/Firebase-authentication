@@ -11,7 +11,6 @@ The project provides a simple and responsive authentication flow for creating ac
 * 🎉 SweetAlert notifications
 * ✅ Authentication success page
 * 📱 Responsive UI
-* 🌙 Modern dark-themed interface
 * ⚡ Firebase integration
 * 🛡️ Security documentation
 
