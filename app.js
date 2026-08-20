@@ -3,7 +3,6 @@ import {
     getAuth,
     createUserWithEmailAndPassword
 } from "https://www.gstatic.com/firebasejs/12.17.1/firebase-auth.js";
-
 const firebaseConfig = {
     apiKey: "AIzaSyAWZl48_s-hi28p3f3Im7gw4NRaG6aeT4w",
     authDomain: "ctc-msre.firebaseapp.com",
